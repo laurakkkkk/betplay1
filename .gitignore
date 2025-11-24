@@ -1,0 +1,11 @@
+# En la terminal de VSC, crea el archivo:
+```
+
+**Contenido del `.gitignore`:**
+```
+node_modules/
+.env
+*.sqlite
+*.db
+db.sqlite
+.DS_Store

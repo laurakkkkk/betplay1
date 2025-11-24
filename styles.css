@@ -1,0 +1,34 @@
+
+/* styles.css - Diseño básico y limpio para la maqueta */
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --muted:#9aa4b2;
+  --accent:#0ea5a4;
+  --surface:#0f1724;
+  --glass: rgba(255,255,255,0.03);
+  --gap:16px;
+  --radius:12px;
+  color-scheme: dark;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%; margin:0; background:linear-gradient(180deg,var(--bg),#08101a 80%); color:#e6eef6;}
+a{color:var(--accent); text-decoration:none}
+.bp-header{backdrop-filter: blur(6px); background: linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.00)); border-bottom:1px solid rgba(255,255,255,0.03); position:sticky; top:0; z-index:50}
+.bp-header-inner{max-width:1200px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; padding:12px 20px;}
+.bp-brand{font-size:1.1rem; margin:0; letter-spacing:0.6px}
+.bp-nav a{margin-left:14px; font-size:0.95rem; color:var(--muted)}
+
+.bp-main{display:flex; gap:var(--gap); max-width:1200px; margin:20px auto; padding:0 20px; align-items:flex-start}
+.bp-sidebar{width:220px; background:var(--glass); border-radius:var(--radius); padding:14px; border:1px solid rgba(255,255,255,0.02)}
+.bp-sidebar h3{margin-top:0; margin-bottom:8px}
+.bp-content{flex:1; min-height:60vh;}
+.bp-original-content{background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00)); padding:12px; border-radius:10px; border:1px solid rgba(255,255,255,0.03)}
+.bp-footer{max-width:1200px; margin:20px auto; padding:12px 20px; color:var(--muted); font-size:0.9rem}
+
+@media (max-width:900px){
+  .bp-main{flex-direction:column; padding:0 12px}
+  .bp-sidebar{width:100%}
+}
